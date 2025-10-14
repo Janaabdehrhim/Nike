@@ -1,0 +1,725 @@
+:root {
+    --main: rgb(251, 37, 39);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* NAv*/
+nav.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: rgb(251, 37, 39, 0.45) 0px 25px 20px -20px;
+
+}
+
+nav.navbar .navbar-brand {
+    width: 8%;
+}
+
+nav.navbar .navbar-collapse .nav-item .nav-link {
+    color: #777;
+    letter-spacing: 1.5px;
+    position: relative;
+
+}
+
+nav.navbar .navbar-collapse .nav-item .nav-link:hover,
+nav.navbar .navbar-collapse .nav-item.active .nav-link {
+    color: var(--main);
+    cursor: pointer;
+}
+
+nav.navbar .navbar-collapse .nav-item .nav-link::before {
+    content: "";
+    display: block;
+    width: 30%;
+    height: 20%;
+    position: absolute;
+    top: 0;
+    left: -30%;
+    opacity: 0;
+    border-top: 1px solid;
+    border-left: 1px solid;
+    border-color: var(--main);
+    transition-duration: 0.5s;
+
+
+}
+
+nav.navbar .navbar-collapse .nav-item .nav-link::after {
+    content: "";
+    display: block;
+    width: 30%;
+    height: 20%;
+    opacity: 0;
+    position: absolute;
+    bottom: 0;
+    right: -30%;
+    border-bottom: 1px solid;
+    border-right: 1px solid;
+    border-color: var(--main);
+    transition-duration: 0.5s;
+}
+
+nav.navbar .navbar-collapse .nav-item .nav-link:hover::before,
+nav.navbar .navbar-collapse .nav-item.active .nav-link::before {
+    left: 0;
+    opacity: 1;
+}
+
+nav.navbar .navbar-collapse .nav-item .nav-link:hover::after,
+nav.navbar .navbar-collapse .nav-item.active .nav-link::after {
+    right: 0;
+    opacity: 1;
+}
+
+nav.navbar .navbar-collapse .nav-item i {
+    color: #777;
+    font-size: 27px;
+    transition-duration: 0.5s;
+    cursor: pointer;
+}
+
+nav.navbar .navbar-collapse .nav-item i:hover {
+    color: var(--main);
+    cursor: pointer;
+}
+
+/*==============================header============================*/
+header {
+    height: 100vh;
+}
+
+header .slider {
+    position: relative;
+}
+
+header .slides {
+    position: relative;
+}
+
+header .slides .slide {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header .slides .slide:nth-of-type(1) {
+    background-image: url("../images/sport/home-bg-1.jpg");
+}
+
+header .slides .slide:nth-of-type(2) {
+    background-image: url("../images/sport/home-bg-2.jpg");
+}
+
+header .slides .slide:nth-of-type(3) {
+    background-image: url("../images/sport/home-bg-3.jpg");
+}
+
+header .slides .slide.active {
+    z-index: 2;
+}
+
+header .slider button {
+    position: absolute;
+    top: 50%;
+    z-index: 4;
+    transform: translatey(-50%);
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+    border: 1px solid var(--main);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--main);
+}
+
+header .slider button:hover {
+    color: #F2F2F2;
+    background-color: var(--main);
+}
+
+header .slider button.next {
+    right: 20px;
+}
+
+header .slider button.pre {
+    left: 20px;
+}
+
+header .slider .slide .row .item {
+    position: relative;
+    width: 100%;
+}
+
+header .slider .slide .row .item.part1 {
+    left: -800px;
+    transition-duration: 1s;
+    transition-delay: 1.2s;
+}
+
+header .slider .slide img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translatey(-25%);
+    transition-duration: 1s;
+}
+
+header .slider .slide img.tex {
+    top: -500px;
+    width: 85%;
+    transition-duration: 1s;
+    transition-delay: 0.5s;
+}
+
+header .slider .slide img.shoes {
+    transform: translatey(-35%) rotate(20deg) scale(0);
+}
+
+header .slider .slide.active.show img.shoes {
+    width: 90%;
+    transform: translatey(5%) rotate(-20deg) scale(1);
+}
+
+header .slider .slide.active.show img.tex {
+    top: 0px;
+}
+
+header .slider .slide.active.show .item.part1 {
+    left: 0;
+}
+
+header .slider .slide .row .item h4 {
+    font-size: 35px;
+}
+
+header .slider .slide .row .item p {
+    color: #777;
+}
+
+header .slider .slide .row .item h2 {
+    font-size: 70px;
+    font-weight: 300;
+}
+
+header .slider .slide:nth-of-type(1) .row .item h4 {
+    color: var(--main);
+}
+
+header .slider .slide:nth-of-type(2) .row .item h4 {
+    color: var(--second);
+}
+
+header .slider .slide:nth-of-type(3) .row .item h4 {
+    color: var(--third);
+}
+
+header .slider .slide:nth-of-type(1) .row .item.part1 a {
+    border: 1px solid var(--main);
+    border-radius: 5px;
+    color: var(--main);
+}
+
+header .slider .slide:nth-of-type(2) .row .item.part1 a {
+    border: 1px solid var(--second);
+    border-radius: 5px;
+    color: var(--second);
+}
+
+header .slider .slide:nth-of-type(3) .row .item.part1 a {
+    border: 1px solid var(--third);
+    border-radius: 5px;
+    color: var(--third);
+}
+
+header .slider .slide .row .item.part1 a:hover {
+    color: #F2F2F2;
+    background-color: var(--main);
+}
+
+
+.loading {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 60000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    opacity: 1;
+    transition-duration: 1s;
+}
+
+.loading.hide {
+    opacity: 0;
+}
+
+/* POP up*/
+.popup {
+    width: 100%;
+    height: 100%;
+    z-index: 5000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    display: none;
+    transition-duration: 1s;
+}
+
+.popup.active {
+    display: flex;
+}
+
+.popup.show {
+    opacity: 1;
+}
+
+.popup .box {
+    width: 400px;
+    background-color: color-mix(in srgb, var(--main) 20%, transparent);
+    padding: 20px;
+    border-radius: 15px;
+    position: relative;
+    top: -200%;
+    opacity: 0;
+    transition-duration: 1s;
+    transition-delay: 0.5s;
+
+}
+
+.popup.show .box {
+    top: 0;
+    opacity: 1;
+
+}
+
+.popup .box .head i {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 25px;
+    color: white;
+
+}
+
+.popup .box .body button {
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+.popup .box .body button:hover {
+    background-color: color-mix(in srgb, var(--main) 50%, transparent);
+    color: white;
+}
+
+.popup.product .box {
+    width: 800px;
+}
+
+.popup.product .box .part2 {
+    margin: auto;
+    color: #EAEAEA;
+}
+
+.popup.product .box .part2 button {
+    border: 1px solid var(--main);
+    border-radius: 10px;
+    color: #EAEAEA;
+    transition-duration: 1s;
+}
+
+.popup.product .box .part2 button:hover,
+.popup.product .box .part2 button.selected {
+    background-color: var(--main)
+}
+
+.popup[data-popup="shop"] .box {
+    margin: auto;
+    margin-top: 50px;
+    width: 80%;
+    height: fit-content;
+
+}
+
+.popup[data-popup="shop"] .box .body img {
+    width: 100%;
+}
+
+.popup[data-popup="shop"] {
+    overflow-y: scroll;
+}
+
+.popup[data-popup="shop"] .box .body .item h2 {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.popup[data-popup="shop"] .box .body .item {
+    background-color: #fff;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.popup[data-popup="shop"] .box .body .item button {
+    background-color: var(--main);
+}
+
+.popup[data-popup="shop"] .box .body .item button:hover {
+    background-color: color-mix(in srgb, var(--main) 80%, transparent);
+}
+
+.popup[data-popup="shop"] .box .body button.buy {
+    background-color: #fff;
+    color: var(--main);
+    transition-duration: 1s;
+}
+
+.popup[data-popup="shop"] .box .body .content {
+    width: 100%;
+    background-color: transparent;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 5px;
+    color: rgb(227, 205, 205);
+}
+
+.popup[data-popup="shop"] .box .body button.buy:hover {
+    background-color: rgba(0, 128, 0, 0.702);
+    color: #fff;
+}
+
+.popup[data-popup="shop"] .box {
+    margin: auto;
+    margin-top: 50px;
+    width: 80%;
+    height: fit-content;
+
+}
+
+.popup[data-popup="shop"] .box .body img {
+    width: 100%;
+}
+
+.popup[data-popup="shop"] {
+    overflow-y: scroll;
+}
+
+.popup[data-popup="shop"] .box .body .item h2 {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.popup[data-popup="shop"] .box .body .item {
+    background-color: #fff;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.popup[data-popup="shop"] .box .body .item button {
+    background-color: var(--main);
+}
+
+.popup[data-popup="shop"] .box .body .item button:hover {
+    background-color: color-mix(in srgb, var(--main) 80%, transparent);
+}
+
+.popup[data-popup="shop"] .box .body button.buy {
+    background-color: #fff;
+    color: var(--main);
+    transition-duration: 1s;
+}
+
+.popup[data-popup="shop"] .box .body .content {
+    width: 100%;
+    background-color: transparent;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 5px;
+    color: rgb(227, 205, 205);
+}
+
+.popup[data-popup="shop"] .box .body button.buy:hover {
+    background-color: rgba(0, 128, 0, 0.702);
+    color: #fff;
+}
+.popup[data-popup="fav"] .box {
+    margin: auto;
+    margin-top: 50px;
+    width: 80%;
+    height: fit-content;
+
+}
+
+.popup[data-popup="fav"] .box .body img {
+    width: 100%;
+}
+
+.popup[data-popup="fav"] {
+    overflow-y: scroll;
+}
+
+.popup[data-popup="fav"] .box .body .item h2 {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.popup[data-popup="fav"] .box .body .item {
+    background-color: #fff;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.popup[data-popup="fav"] .box .body .item button {
+    background-color: var(--main);
+}
+
+.popup[data-popup="fav"] .box .body .item button:hover {
+    background-color: color-mix(in srgb, var(--main) 80%, transparent);
+}
+
+.popup[data-popup="fav"] .box .body button.buy {
+    background-color: #fff;
+    color: var(--main);
+    transition-duration: 1s;
+}
+
+.popup[data-popup="fav"] .box .body .content {
+    width: 100%;
+    background-color: transparent;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 5px;
+    color: rgb(227, 205, 205);
+}
+
+.popup[data-popup="fav"] .box .body button.buy:hover {
+    background-color: rgba(0, 128, 0, 0.702);
+    color: #fff;
+}
+
+#Offer {
+    overflow: hidden;
+
+}
+
+#Offer img {
+    transform: scale(1.05);
+    transition-duration: 1s;
+
+}
+
+#Offer .item {
+    position: relative;
+    overflow: hidden;
+}
+
+#Offer .item:hover img {
+    transform: scale(1.1);
+}
+
+#Offer .item::after {
+    content: "";
+    display: block;
+    width: 250%;
+    height: 65%;
+    position: absolute;
+    top: -60%;
+    left: 70%;
+    background-color: rgba(255, 255, 255, 0.5);
+    transform: rotate(45deg);
+    transition-duration: 1.5s;
+}
+
+#Offer .item:hover::after {
+    top: 160%;
+    left: -130%;
+}
+
+#Latest .mainrow {
+    border: 2px solid var(--main);
+    border-radius: 5px;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+#Latest .item {
+    margin: 20px;
+}
+
+#Latest .item h2 {
+    color: var(--main);
+}
+
+#Latest .item button {
+    border: 1px solid var(--main);
+    border-radius: 5px;
+    color: var(--main);
+    transition-duration: 1s;
+}
+
+#Latest .item button:hover,
+#Latest .item button.selected {
+    color: white;
+    background-color: var(--main);
+}
+
+#Latest .part2 {
+    margin-top: 30px;
+}
+
+#Latest .item p {
+    color: #777;
+}
+
+#Latest .item strong {
+    font-weight: 900;
+}
+
+ul.size li {
+    width: 25px;
+    height: 20px;
+    margin: auto;
+    text-align: center;
+    border: 1px solid var(--main);
+    border-radius: 2px;
+    color: var(--main);
+    transition-duration: 1s;
+}
+
+ul.size li:hover,
+ul.size li.active {
+    color: white;
+    background-color: var(--main);
+}
+
+#Latest .products .item ul li img {
+    width: 100%;
+    border: 2px solid var(--main);
+    border-radius: 5px;
+    transition-duration: 1s;
+    transform: scale(1);
+}
+
+#Latest .products .item ul li img:hover {
+    transform: scale(1.1);
+    background-color: color-mix(in srgb, var(--main) 20%, transparent);
+}
+
+#Latest .products .item .mainimg {
+    width: 60%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#Featured .product {
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 20%;
+    margin-inline: 25px;
+    position: relative;
+}
+
+#Featured .product {
+    position: relative;
+}
+
+#Featured .product .item .heart {
+    position: absolute;
+    color: var(--main);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    transition: all 0.6s ease;
+    pointer-events: none;
+    font-size: 60px;
+}
+
+#Featured .product .item .save h6 {
+    background: #ADA996;
+    /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #EAEAEA, #DBDBDB, #F2F2F2, #ADA996);
+    /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #EAEAEA, #DBDBDB, #F2F2F2, #ADA996);
+    /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    position: absolute;
+    top: 5px;
+    left: -250px;
+    padding: 2px 3px;
+    border-radius: 0 5px 5px 0;
+    transition-duration: 1s;
+    color: var(--main);
+
+}
+
+#Featured .product .item:hover .save h6 {
+    left: 0px;
+}
+
+#Featured .product .item .dis h6 {
+    background-color: var(--main);
+    color: #ffffff;
+    padding: 2%;
+    width: 100%;
+    transform: translateX(45%) rotate(55deg);
+}
+
+#Featured .product .item .body .search {
+    color: var(--main);
+    font-size: 25px;
+}
+
+#Featured .product .item .body .indics {
+    color: var(--main);
+}
+
+#Featured .product .item .body .indics .active {
+    background-color: var(--main);
+    border-radius: 100%;
+}
+
+#Featured .product .item .body .search,
+#Featured .product .item .body .indics {
+    transform: translateY(150%);
+    opacity: 0;
+    transition-duration: 1s;
+}
+
+#Featured .product .item.item:hover .body .search,
+#Featured .product .item.item:hover .body .indics {
+    opacity: 1;
+    transform: translateY(0);
+    cursor: pointer;
+}

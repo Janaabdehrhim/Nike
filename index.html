@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/font.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/index.res.css">
+    <link rel="shortcut icon" class="icon" href="images/logo.png">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                <img src="images/logo.png" alt="" class="img-fluid"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <ul class="navbar-nav mx-5 mb-2 mb-lg-0 text-center">
+                    <li class="nav-item me-2 active">
+                        <a class="nav-link " aria-current="page" href="#Home">Home</a>
+                    </li>
+                    <li class="nav-item me-2">
+                        <a class="nav-link " aria-disabled="true" href="#Latest">Latest</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#Featured">Featured</a>
+                    </li>
+                </ul>
+                <form class="d-flex mx-auto" role="search" onsubmit="return false;">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"
+                        id="searchInput" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+
+                <ul class="navbar-nav flex-row justify-content-center  mx-mb-2 mb-lg-0 list-unstyled keys ">
+
+
+                    <li class="nav-item me-3 ">
+
+                        <i class="fa-solid fa-heart" data-key="fav"></i>
+                    </li>
+                    <li class="nav-item me-3">
+
+                        <i class="fa-solid fa-cart-shopping" data-key="shop"></i>
+                    </li>
+                    <li class="nav-item">
+
+                        <i class="fa-solid fa-user" data-key="login"></i>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header id="Home">
+        <div class="slider h-100">
+            <div class="slides h-100">
+                <div class="slide active h-100" data-id="0" data-color="--first">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <div class="item part1">
+                                    <h4>Nike Red Shoes</h4>
+                                    <h2>Nike Metcon Shoes</h2>
+                                    <p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Repellat Maiores Et Eos
+                                        Eaque Veritatis Aut Laboriosam Earum Dolorem Iste Atque.</p>
+                                    <a class="btn" href="">See More</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="item part2">
+                                    <img src="images/sport/home-text-1.png" alt="" class="tex img-fluid">
+                                    <img src="images/sport/home-shoe-1.png" alt="" class="shoes img-fluid">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="slide  h-100" data-id="1" data-color="--second">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <div class="item part1">
+                                    <h4>Nike Blue Shoes</h4>
+                                    <h2>Nike Metcon Shoes</h2>
+                                    <p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Repellat Maiores Et Eos
+                                        Eaque Veritatis Aut Laboriosam Earum Dolorem Iste Atque.</p>
+                                    <a class="btn" href="">See More</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="item part2">
+                                    <img src="images/sport/home-text-2.png" alt="" class="tex img-fluid">
+                                    <img src="images/sport/home-shoe-2.png" alt="" class="shoes img-fluid">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide  h-100" data-id="2" data-color="--third">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <div class="item part1">
+                                    <h4>Nike Yellow Shoes</h4>
+                                    <h2>Nike Metcon Shoes</h2>
+                                    <p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Repellat Maiores Et Eos
+                                        Eaque Veritatis Aut Laboriosam Earum Dolorem Iste Atque.</p>
+                                    <a class="btn" href="">See More</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="item part2">
+                                    <img src="images/sport/home-text-3.png" alt="" class="tex img-fluid">
+                                    <img src="images/sport/home-shoe-3.png" alt="" class="shoes img-fluid">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class=" btn next"><i class="fa-solid fa-angle-right"></i></button>
+            <button class=" btn pre"><i class="fa-solid fa-angle-left"></i></button>
+        </div>
+    </header>
+
+    <section id="Latest" class="py-4 py-lg-5">
+
+        <div class="container">
+
+            <div class="header text-center mb-4 mb-lg-5">
+                <h2 class="text-center">LATEST PRODUCTS</h2>
+
+                <img src="images/nike-logo.png" alt="" class="img-fluid">
+            </div>
+            <div class="products">
+
+
+
+            </div>
+        </div>
+
+    </section>
+    <section id="Featured">
+        <div class="container ">
+
+            <div class="header text-center mb-4 mb-lg-5">
+                <h2>FEATURED PRODUCTS </h2>
+
+                <img src="images/nike-logo.png" alt="" class="img-fluid sign">
+            </div>
+            <div class="row justify-content-center">
+
+            </div>
+        </div>
+    </section>
+    <div class="loading ">
+        <img src="images/nike.gif" alt="">
+    </div>
+    <div class="popup" data-popup="login">
+        <div class="box">
+            <div class="head mb-3 ">
+                <h2 class="text-center">Login</h2>
+                <i class="fa-regular fa-circle-xmark exit"></i>
+            </div>
+            <div class="body">
+                <form class="my-3">
+                    <div class="input-group mb-3">
+                        <input type="text" class="form-control" placeholder="UserName*" autocomplete="off" required>
+                    </div>
+                    <div class="input-group mb-3">
+                        <input type="text" class="form-control" placeholder="Password*" autocomplete="off" required>
+                    </div>
+                    <div class="input-group">
+                        <button class="btn d-block w-100">Login</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="popup" data-popup="shop">
+        <div class="box">
+            <div class="head mb-3 ">
+                <h2 class="text-center h1" style="color: white;">Shop</h2>
+                <i class="fa-regular fa-circle-xmark exit"></i>
+            </div>
+            <div class="container">
+                <div class="body">
+                    <div class="row">
+
+
+                    </div>
+                    <button class="btn buy " style="width: 100%;">Buy Now</button>
+                    <div class="content d-none">
+                        <h2 class="text-center py-2 ">There Are No Products</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="popup" data-popup="fav">
+        <div class="box">
+            <div class="head mb-3 ">
+                <h2 class="text-center" style="color: white;">Fav Items </h2>
+                <i class="fa-regular fa-circle-xmark exit"></i>
+            </div>
+            <div class="container">
+                <div class="body">
+                    <div class="row">
+
+
+                    </div>
+                    <button class="btn buy fav " style="width: 100%;">Buy Now</button>
+                    <div class="content  fav d-none">
+                        <h2 class="text-center py-2 ">There Are No Products</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="popup product" data-popup="product">
+        <div class="box">
+            <div class="row">
+
+            </div>
+        </div>
+    </div>
+    <section id="Offer">
+        <div class="row">
+            <div class="col-sm-6   p-0 m-0">
+                <div class="item">
+                    <img src="images/home-banner-1.png" alt="" class="img-fluid">
+                </div>
+            </div>
+            <div class="col-sm-6 p-0 m-0">
+                <div class="item">
+                    <img src="images/home-banner-2.png" alt="" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/shoes.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>

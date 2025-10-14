@@ -1,0 +1,242 @@
+/*  350 
+    450
+    650
+    850
+    1050
+    */
+
+@media (max-width :1300px) {
+  nav.navbar .navbar-brand {
+    width: 15%;
+  }
+
+  nav.navbar .navbar-collapse .nav-item .nav-link::before {
+    width: 10%;
+    height: 20%;
+  }
+
+  nav.navbar .navbar-collapse .nav-item .nav-link::after {
+    width: 10%;
+    height: 20%;
+  }
+
+
+  header .slider button {
+    top: 90%;
+
+  }
+
+  header .slider button.pre {
+    left: 65%;
+  }
+
+  header .slider .slide .row .item h4 {
+    margin: 25px 0px 0px 0px;
+    font-size: 20px;
+  }
+
+  header .slider .slide .row .item h2 {
+    font-size: 40px;
+  }
+
+  header .slider .slide .row .item p {
+    font-size: 12px;
+  }
+
+  header .slides .slide {
+    top: 60px;
+    justify-content: start;
+    align-items: start;
+  }
+
+  header .slider .slide img {
+    transform: translatey(-30%);
+  }
+
+  header .slider .slide.active.show img.shoes {
+    transform: translatey(-25%) rotate(-40deg) scale(1);
+  }
+
+  nav.navbar .navbar-collapse .nav-item i {
+    margin: 25px 0px 0px 0px;
+  }
+
+  .popup .box {
+    width: 300px;
+  }
+
+  .header {
+    margin: 85px;
+  }
+
+  .header h2 {
+    position: absolute;
+    top: 50%;
+    left: 45%;
+    transform: translate(-50%, -50%);
+    font-size: 25px;
+  }
+
+  .header img {
+    width: 100%;
+
+  }
+
+  #Latest .products .item .mainimg {
+    width: 100%;
+  }
+
+  #Latest .mainrow {
+    margin: 20px;
+
+  }
+
+  #Featured .product {
+    width: 60%;
+  }
+
+  .popup.product .box {
+    width: 300px;
+  }
+
+  .popup.product .box p {
+    font-size: 10px;
+  }
+
+  .popup.product .box h2 {
+    font-size: 15px;
+  }
+}
+
+@media (min-width:371px) and (max-width :1300px) {
+  header .slider .slide img {
+    transform: translatey(-15%);
+  }
+
+  header .slider .slide.active.show img.shoes {
+    transform: translatey(-5%) rotate(-40deg) scale(1);
+  }
+
+  header .slider button.pre {
+    left: 70%;
+  }
+
+  .header img {
+    width: 200px;
+  }
+
+  .popup .box {
+    width: 400px;
+  }
+}
+
+@media (min-width:577px) and (max-width :1300px) {
+  header .slider button.pre {
+    left: 82%;
+  }
+
+}
+
+
+@media (min-width:769px) and (max-width :1300px) {
+  header .slider .slide .row .item h4 {
+    margin: 70px 0px 0px 0px;
+  }
+
+  header .slider .slide img {
+    width: 65%;
+    transform: translatey(-20%);
+  }
+
+  header .slider .slide.active.show img.shoes {
+    transform: translatey(-5%) rotate(-30deg) scale(1);
+  }
+
+  header .slider button.next {
+    right: 20px;
+  }
+
+  header .slider button.pre {
+    left: 20px;
+
+  }
+
+  header .slider button {
+    top: 50%;
+  }
+
+  #Latest .products .item .mainimg {
+    width: 70%;
+    margin: 0 auto;
+  }
+
+
+  #Featured .product {
+    width: 40%;
+  }
+}
+
+
+@media (min-width:993px) and (max-width :1300px) {
+  nav.navbar .navbar-brand {
+    width: 10%;
+  }
+
+  header .slider .slide .row .item h4 {
+    margin: 0px
+  }
+
+  header .slider .slide img {
+    width: 100%;
+    transform: translatey(-35%);
+
+  }
+
+  header .slides .slide {
+    top: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .header img {
+    width: 30%;
+
+  }
+
+  .header {
+    margin: 0px;
+  }
+
+  #Latest .products .item ul li img {
+    width: 170%;
+  }
+
+  #Latest .products .item .mainimg {
+    width: 60%;
+  }
+
+  #Featured .product {
+    width: 20%;
+  }
+
+  .popup.product .box {
+    width: 800px;
+  }
+
+  .popup.product .box p {
+    font-size: 20px;
+  }
+
+  .popup.product .box h2 {
+    font-size: 20px;
+  }
+
+}
+
+@media (min-width:1181px) and (max-width :1300px) {
+  #Latest .products .item .mainimg {
+    width: 80%;
+  }
+
+}
